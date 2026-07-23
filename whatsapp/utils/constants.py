@@ -1,0 +1,35 @@
+from pathlib import Path
+
+from django.conf import settings
+
+
+BASE_DIR = Path(settings.BASE_DIR)
+
+MEDIA_DIR = BASE_DIR / "media"
+
+LOG_DIR = BASE_DIR / "logs"
+
+SCREENSHOT_DIR = BASE_DIR / "screenshots"
+
+BROWSER_PROFILE = BASE_DIR / "browser_profile"
+
+
+STATUS_PENDING = "PENDING"
+
+STATUS_SCHEDULED = "SCHEDULED"
+
+STATUS_PUBLISHED = "PUBLISHED"
+
+STATUS_FAILED = "FAILED"
+
+STATUS_RETRYING = "RETRYING"
+
+
+PRIORITY_LOW = "LOW"
+
+PRIORITY_NORMAL = "NORMAL"
+
+PRIORITY_HIGH = "HIGH"
+
+
+MAX_RETRY = 3

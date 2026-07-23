@@ -1,0 +1,32 @@
+#Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Virtual Environment
+venv/
+
+# Envrionment Variables
+.env
+
+# Browser Session
+browser_profile/
+
+# Logs
+logs/
+
+# Screenshots
+screenshots/
+
+#Media
+media/published/
+media/failed/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+

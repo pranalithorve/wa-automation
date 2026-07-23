@@ -1,0 +1,5 @@
+django
+playwright
+python-dotenv
+pillow
+apscheduler
